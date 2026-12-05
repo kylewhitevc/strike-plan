@@ -3,8 +3,7 @@ import { ProofBar } from "./components/ProofBar";
 import { FloorSection, Idea, TheFile } from "./components/Sections";
 import { Shows, Numbers, Lessons, Months, Ask, Appendix, Footer } from "./components/Sections";
 import { Till } from "./components/Till";
-import { demo } from "./content/plan";
-import { meta } from "./content/plan";
+import { meta, till } from "./content/plan";
 
 const nav = [
   ["#file", "The file"],
@@ -116,10 +115,10 @@ export default function App() {
         <section className="section" id="till">
           <div className="section-head reveal">
             <span className="label">
-              <span className="label-n">05</span> {demo.label}
+              <span className="label-n">05</span> {till.label}
             </span>
-            <h2>{demo.heading}</h2>
-            <p className="dek">{demo.dek}</p>
+            <h2>{till.heading}</h2>
+            <p className="dek">{till.dek}</p>
           </div>
           <Till />
         </section>

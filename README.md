@@ -1,14 +1,34 @@
-# Proof, not promises
+# Strike Hall
 
-A proposal for Jack Mallers and Strike: one public proof surface, five
-deliverables, three phases with a gate on each. The page is the work sample, so
-it follows its own rule — every external claim carries a source and a date,
-anything unverified is labelled a hypothesis, and the counter along the bottom
-is computed at render from the same file the page reads.
+A proposal for Jack Mallers and Strike: take the 186,703 sq ft Macy's box at
+Southern Park Mall when the lease ends in March 2027, put eight local makers on
+the floor, put a camera in front of the benches, and put every sale through
+Strike.
+
+The page is the work sample, so it follows its own rule: every number carries a
+tag — `sourced` to a public record, `quoted` from an offering file or broker
+listing, or `assumed` by the author — and the bar along the bottom counts them at
+render from the same file the page reads.
 
 Prepared by Kyle White, December 2026.
 
 Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.nsite.run/
+
+## What is on the page
+
+1. **The file** — the acquisition numbers, from the recorded transfer to the
+   tax arrears, including the box that is not for sale (Dillard's, Cafaro's).
+2. **The idea** — floor, room, till.
+3. **The floor** — an SVG lease plan of eight units, a forty-seat room, an edit
+   bay and the till, plus the unit list.
+4. **The shows** — four formats, each shot on the floor it is about.
+5. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
+   78/12/10 and settled in 1.4 seconds. Synthetic, and labelled as such.
+6. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
+   gap, and the maths for why the full box closes it.
+7. **The lessons** — the four ways this idea has already died elsewhere.
+8. **The gates** — three dated checkpoints, each written to be failed.
+9. **The ask** — twenty minutes, $150,000, first right on the box.
 
 ## Stack
 
@@ -60,7 +80,11 @@ manifest is written here.
 
 ## What is synthetic
 
-The receipt in "What the borrower sees" is sample data: no real borrower,
-address or attestation appears. It is labelled `sample` on the card and in the
-copy for that reason. "Run the check" simulates the four reads locally; it does
-not call Strike or a Bitcoin node.
+The receipt (stock `SP-000128`) is sample data: no real sale, merchant or
+settlement appears. "Ring it up" replays a scripted sequence in the browser; it
+does not call Strike. The sats amount is fixed against the quoted rate on the
+page, not fetched live.
+
+The unit economics are a plan, not a done deal: rent is the broker's asking
+rate, and build-out, staffing, sales and event revenue are the author's
+assumptions. The `assumed` tags say so individually.

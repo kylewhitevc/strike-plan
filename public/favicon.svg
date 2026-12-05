@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#07080a"/>
-  <path d="M9 8h11M9 16h11M9 24h6" stroke="#f7931a" stroke-width="2.5"/>
-  <path d="M23 19l3 3 3-6" stroke="#62e6a7" stroke-width="2.5" fill="none" transform="translate(-3 1)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Strike Hall">
+  <rect width="32" height="32" fill="#0b0b0c" />
+  <rect x="4.5" y="4.5" width="23" height="23" fill="none" stroke="#f7931a" stroke-width="1.5" />
+  <rect x="11" y="11" width="10" height="10" fill="#f7931a" />
 </svg>

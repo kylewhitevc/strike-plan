@@ -1,9 +1,9 @@
 {
-  "name": "strike-proof",
+  "name": "strike-hall",
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Proof, not promises: a proposal for Strike.",
+  "description": "Strike Hall: a maker floor, a room and a till in the Macy's box at Southern Park Mall. A proposal for Strike.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
