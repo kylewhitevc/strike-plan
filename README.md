@@ -68,15 +68,24 @@ the URL changes with it.
 
 ```bash
 npm run build
-npx nsite-cli upload dist -s https://nostr.download   # blobs to Blossom
-npm run publish:nsite                                 # manifest to the relays
+node scripts/upload-blossom.mjs dist .nsite-key https://nostr.download,https://blossom.primal.net
+npm run publish:nsite
 ```
+
+`scripts/upload-blossom.mjs` is a small BUD-02 uploader: it signs a kind `24242`
+event per file and `PUT`s the bytes, so the blobs land on both servers and either
+one can serve them. `nsite-cli` hangs against these servers, which is why the
+upload is done here.
 
 `scripts/publish-nsite.mjs` hashes the build, writes the `path` tags, computes
 the aggregate `x` hash and publishes the manifest with the relay and Blossom
 hints gateways need. `nsite-cli` alone publishes the older v1 manifest
 (kind `34128`), which current gateways no longer resolve — that is why the
 manifest is written here.
+
+Publish the blobs **before** the manifest. The manifest is what gateways read
+first: point it at hashes that are not on a server yet and the site 502s until
+they are.
 
 ## What is synthetic
 
