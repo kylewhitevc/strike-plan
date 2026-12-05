@@ -1,45 +1,39 @@
-import { gaps, sources, stats, timeline } from "../content/plan";
+import { economics, figures, theFile, unverified } from "../content/plan";
 
-/**
- * Counted, never written by hand: every external claim here is an entry in the
- * timeline or the stats row, and the unsourced count is whatever is left over.
- */
+/** Counted from the data, never written by hand. */
 export function ProofBar() {
-  const external = [...timeline, ...stats];
-  const cited = external.filter((entry) => entry.source.length > 0).length;
-  const unsourced = external.length - cited;
-  const hypotheses = gaps.filter((gap) => gap.status === "hypothesis").length;
+  const tagged = [
+    ...figures,
+    ...theFile.rows,
+    ...economics.costs,
+    ...economics.revenue,
+  ];
+  const count = (tag: string) => tagged.filter((row) => row.tag === tag).length;
 
   return (
     <div className="proof-bar">
-      <span>
-        sources <b>{Object.keys(sources).length}</b>
+      <span className="ok">
+        sourced <b>{count("sourced")}</b>
       </span>
       <span className="sep" aria-hidden="true">
         /
       </span>
       <span>
-        external claims <b>{external.length}</b>
+        quoted <b>{count("quoted")}</b>
+      </span>
+      <span className="sep" aria-hidden="true">
+        /
+      </span>
+      <span className="warn">
+        assumed <b>{count("assumed")}</b>
       </span>
       <span className="sep" aria-hidden="true">
         /
       </span>
       <span>
-        cited <b>{cited}</b>
+        unverified <b>{unverified.length}</b>
       </span>
-      <span className="sep" aria-hidden="true">
-        /
-      </span>
-      <span>
-        hypotheses <b>{hypotheses}</b>
-      </span>
-      <span className="sep" aria-hidden="true">
-        /
-      </span>
-      <span className={unsourced === 0 ? "ok" : "bad"}>
-        unsourced <b>{unsourced}</b>
-      </span>
-      <span className="bar-note">counted at render, from the same file the page reads</span>
+      <span className="bar-note">counted at render · every number on this page carries one of these</span>
     </div>
   );
 }

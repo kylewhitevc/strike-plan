@@ -1,19 +1,30 @@
-import { sources, type SourceId } from "../content/plan";
+import { sources, type SourceId, type Tag } from "../content/plan";
 
 const SHORT: Record<SourceId, string> = {
-  about: "history",
-  home: "strike.me",
-  private: "private",
-  business: "business",
-  updates: "updates",
-  docs: "docs",
-  blog: "global",
-  africa: "africa",
-  bm: "bitcoin mag",
-  jobs: "job posting",
+  auditor: "auditor",
+  bjd_sale: "bjd",
+  wfmj_tax: "wfmj",
+  bjd_gm: "bjd",
+  loopnet: "loopnet",
+  wfmj_dillards: "wfmj",
+  commons: "commons",
+  census_boardman: "census",
+  census_youngstown: "census",
+  hud: "hud",
+  indy: "autoweek",
+  strike_metrics: "strike",
+  strike_store: "store",
+  jobs: "jobs",
+  barstool_hq: "bisnow",
+  barstool_bars: "inquirer",
+  barstool_model: "fos",
+  pubkey: "washingtonian",
+  bitcoin_park: "scene",
+  solana_spaces: "coindesk",
+  cashapp: "nve",
 };
 
-/** A source chip. Every external claim on the page carries at least one. */
+/** A source chip. Public record, offering file, or broker listing. */
 export function Cite({ ids }: { ids: SourceId[] }) {
   return (
     <span className="cite">
@@ -32,4 +43,9 @@ export function Cite({ ids }: { ids: SourceId[] }) {
       ))}
     </span>
   );
+}
+
+/** sourced / quoted / assumed. The tag is the honesty device. */
+export function TagChip({ tag }: { tag: Tag }) {
+  return <span className={`tag tag-${tag}`}>{tag}</span>;
 }
