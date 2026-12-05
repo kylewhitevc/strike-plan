@@ -1,0 +1,26 @@
+{
+  "name": "strike-proof",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Proof, not promises: a proposal for Strike.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "publish:nsite": "node scripts/publish-nsite.mjs dist .nsite-key"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "nostr-tools": "^2.26.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
