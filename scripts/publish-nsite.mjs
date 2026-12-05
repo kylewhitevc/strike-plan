@@ -2,9 +2,10 @@
 /**
  * Publish the built site as a NIP-5A nsite: root manifest, kind 15128.
  *
- * The blobs must already be on a Blossom server (see README). This script hashes
- * every file in the build, maps it to a path tag, computes the aggregate hash,
- * and publishes the manifest plus the relay and Blossom hints that gateways read.
+ * The blobs must already be on the Blossom servers listed below (see README and
+ * scripts/upload-blossom.mjs). This script hashes every file in the build, maps
+ * it to a path tag, computes the aggregate hash, and publishes the manifest plus
+ * the relay and Blossom hints that gateways read.
  *
  *   node scripts/publish-nsite.mjs dist .nsite-key
  */
@@ -17,7 +18,7 @@ import { finalizeEvent, nip19, SimplePool } from "nostr-tools";
 const dir = process.argv[2] ?? "dist";
 const keyFile = process.argv[3] ?? ".nsite-key";
 
-const SERVER = "https://nostr.download";
+const SERVERS = ["https://nostr.download", "https://blossom.primal.net"];
 const RELAYS = ["wss://nsite.run", "wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net"];
 const LOOKUPS = ["wss://purplepag.es", "wss://nos.lol"];
 
@@ -48,18 +49,18 @@ for (const rel of files.sort()) {
 lines.sort();
 const aggregate = createHash("sha256").update(lines.join(""), "utf8").digest("hex");
 tags.push(["x", aggregate, "aggregate"]);
-tags.push(["server", SERVER]);
-tags.push(["title", "Proof, not promises - a proposal for Strike"]);
+for (const server of SERVERS) tags.push(["server", server]);
+tags.push(["title", "Strike Hall - Macy's leaves in March"]);
 tags.push([
   "description",
-  "A proposal for Jack Mallers and Strike: one public proof surface, three phases, a gate on each.",
+  "A maker floor, a room and a till in the Macy's box at Southern Park Mall: a proposal for Jack Mallers and Strike.",
 ]);
 tags.push(["source", "https://github.com/kylewhitevc/strike-plan"]);
 
 const now = Math.floor(Date.now() / 1000);
 const events = [
   finalizeEvent({ kind: 10002, created_at: now, tags: RELAYS.map((r) => ["r", r]), content: "" }, secret),
-  finalizeEvent({ kind: 10063, created_at: now, tags: [["server", SERVER]], content: "" }, secret),
+  finalizeEvent({ kind: 10063, created_at: now, tags: SERVERS.map((s) => ["server", s]), content: "" }, secret),
   finalizeEvent({ kind: 15128, created_at: now, tags, content: "" }, secret),
 ];
 
