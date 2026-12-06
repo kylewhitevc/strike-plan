@@ -1,6 +1,7 @@
 import { Cite, TagChip } from "./Cite";
 import { Floor } from "./Floor";
 import {
+  acquisition,
   ask,
   economics,
   figures,
@@ -9,6 +10,7 @@ import {
   lessons,
   meta,
   months,
+  operators,
   shows,
   sources,
   theFile,
@@ -64,12 +66,134 @@ export function TheFile() {
   );
 }
 
+export function TheBuy() {
+  return (
+    <section className="section" id="buy">
+      <div className="section-head reveal">
+        <span className="label">
+          <span className="label-n">02</span> {acquisition.label}
+        </span>
+        <h2>{acquisition.heading}</h2>
+        <p className="dek">{acquisition.dek}</p>
+      </div>
+
+      <div className="price-board">
+        {acquisition.ladder.map((rung) => (
+          <article className={`rung rung--${rung.key} reveal`} key={rung.key}>
+            <span className="mono rung-label">{rung.label}</span>
+            <span className="rung-amount">{rung.amount}</span>
+            <span className="mono rung-meta">
+              {rung.foot} · {rung.cap}
+            </span>
+            <p className="rung-note">{rung.note}</p>
+            <div className="rung-foot">
+              <TagChip tag={rung.tag} />
+              <Cite ids={rung.source} />
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div className="buy-split">
+        <div className="buy-build reveal">
+          <h3 className="buy-h">The price is not the cost.</h3>
+          <p className="buy-sub">{acquisition.buildNote}</p>
+
+          <ul className="build-list">
+            {acquisition.build.map((row) => (
+              <li key={row.line}>
+                <span className="build-line">{row.line}</span>
+                <span className="mono build-amount">{row.amount}</span>
+                <TagChip tag={row.tag} />
+                <span className="build-note">{row.note}</span>
+              </li>
+            ))}
+          </ul>
+
+          <dl className="build-total">
+            <div>
+              <dt>carried in</dt>
+              <dd className="mono">{acquisition.buildTotal}</dd>
+            </div>
+            <div>
+              <dt>all in</dt>
+              <dd className="mono strong">{acquisition.allIn}</dd>
+            </div>
+            <div>
+              <dt>yield</dt>
+              <dd className="mono strong">{acquisition.allInYield}</dd>
+            </div>
+          </dl>
+
+          <p className="build-basis">{acquisition.buildBasis}</p>
+        </div>
+
+        <aside className="buy-terms reveal">
+          <span className="mono card-label">the terms</span>
+          <ol>
+            {acquisition.terms.map((term) => (
+              <li key={term.k}>
+                <span className="mono">{term.k}</span>
+                <p>{term.t}</p>
+              </li>
+            ))}
+          </ol>
+        </aside>
+      </div>
+
+      <p className="punch reveal">{acquisition.punch}</p>
+    </section>
+  );
+}
+
+export function Operators() {
+  return (
+    <section className="section" id="operators">
+      <div className="section-head reveal">
+        <span className="label">
+          <span className="label-n">03</span> {operators.label}
+        </span>
+        <h2>{operators.heading}</h2>
+        <p className="dek">{operators.dek}</p>
+      </div>
+
+      <div className="op-list">
+        {operators.roles.map((role) => (
+          <article className="op reveal" key={role.key}>
+            <span className="mono op-n">{role.key}</span>
+            <div className="op-who">
+              <span className="mono op-role">{role.role}</span>
+              <h3>{role.who}</h3>
+              <span className="mono op-where">{role.where}</span>
+            </div>
+            <p className="op-what">{role.what}</p>
+            <p className="op-why">{role.why}</p>
+            <div className="op-meta">
+              <TagChip tag={role.tag} />
+              {role.source.length ? <Cite ids={role.source} /> : null}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <ul className="op-notes">
+        {operators.notes.map((note) => (
+          <li key={note.k}>
+            <span className="mono">{note.k}</span>
+            <p>{note.t}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function Idea() {
   return (
     <section className="section" id="idea">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">02</span> {idea.label}
+          <span className="label-n">04</span> {idea.label}
         </span>
         <h2>{idea.heading}</h2>
         <p className="dek">{idea.dek}</p>
@@ -93,7 +217,7 @@ export function FloorSection() {
     <section className="section" id="floor">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">03</span> The floor
+          <span className="label-n">05</span> The floor
         </span>
         <h2>Eight units, one corridor, forty seats.</h2>
         <p className="dek">
@@ -127,7 +251,7 @@ export function Shows() {
     <section className="section" id="shows">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">04</span> {shows.label}
+          <span className="label-n">06</span> {shows.label}
         </span>
         <h2>{shows.heading}</h2>
         <p className="dek">{shows.dek}</p>
@@ -155,7 +279,7 @@ export function Numbers() {
     <section className="section" id="numbers">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">06</span> {economics.label}
+          <span className="label-n">08</span> {economics.label}
         </span>
         <h2>{economics.heading}</h2>
         <p className="dek">{economics.dek}</p>
@@ -208,7 +332,7 @@ export function Lessons() {
     <section className="section" id="lessons">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">07</span> Why this one does not die
+          <span className="label-n">09</span> Why this one does not die
         </span>
         <h2>Four things the last ten years taught.</h2>
         <p className="dek">
@@ -241,9 +365,9 @@ export function Months() {
     <section className="section" id="months">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">08</span> The gates
+          <span className="label-n">10</span> The gates
         </span>
-        <h2>Three gates, written to be failed.</h2>
+        <h2>Four gates, written to be failed.</h2>
         <p className="dek">
           Same discipline as the acquisition file: a number, a signature or a refusal, and no spend
           before it.
@@ -274,7 +398,7 @@ export function Ask() {
     <section className="section" id="ask">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">09</span> {ask.label}
+          <span className="label-n">11</span> {ask.label}
         </span>
         <h2>{ask.heading}</h2>
       </div>
@@ -340,8 +464,8 @@ export function Appendix() {
         <aside className="unknowns reveal">
           <h3>Not verified</h3>
           <p>
-            These are the four things that would change the plan, and I would rather name them than
-            be caught by them.
+            These are the things that would change the plan — including the one number the offer
+            hangs on — and I would rather name them than be caught by them.
           </p>
           <ul>
             {unverified.map((item) => (

@@ -3,7 +3,8 @@
 A proposal for Jack Mallers and Strike: take the 186,703 sq ft Macy's box at
 Southern Park Mall when the lease ends in March 2027, put eight local makers on
 the floor, put a camera in front of the benches, and put every sale through
-Strike.
+Strike — or buy the whole mall from Kohan for their own basis, $24.1 million all
+cash, and stop paying rent to anyone.
 
 The page is the work sample, so it follows its own rule: every number carries a
 tag — `sourced` to a public record, `quoted` from an offering file or broker
@@ -18,17 +19,25 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
 
 1. **The file** — the acquisition numbers, from the recorded transfer to the
    tax arrears, including the box that is not for sale (Dillard's, Cafaro's).
-2. **The idea** — floor, room, till.
-3. **The floor** — an SVG lease plan of eight units, a forty-seat room, an edit
+2. **The buy** — a price board: open at $21.5M, sign at $24.1M (Kohan's own
+   basis), walk above $27.0M. Then the $6.7M the price does not include, the
+   $30.8M all-in, an 11.2% yield with the box dark, and the five terms.
+3. **The operators** — who signs what: Kohan sells, Cafaro runs the property
+   from half an hour away, the anchors stay, the makers pay rent, the studio
+   stays in-house, Strike takes the rail.
+4. **The idea** — floor, room, till.
+5. **The floor** — an SVG lease plan of eight units, a forty-seat room, an edit
    bay and the till, plus the unit list.
-4. **The shows** — four formats, each shot on the floor it is about.
-5. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
+6. **The shows** — four formats, each shot on the floor it is about.
+7. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
    78/12/10 and settled in 1.4 seconds. Synthetic, and labelled as such.
-6. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
+8. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
    gap, and the maths for why the full box closes it.
-7. **The lessons** — the four ways this idea has already died elsewhere.
-8. **The gates** — three dated checkpoints, each written to be failed.
-9. **The ask** — twenty minutes, $150,000, first right on the box.
+9. **The lessons** — the four ways this idea has already died elsewhere.
+10. **The gates** — four dated checkpoints, starting with the mortgage balance,
+    each written to be failed.
+11. **The ask** — twenty minutes, $150,000, first right on the box, and the
+    building at $24.1M if the pilot holds.
 
 ## Stack
 
