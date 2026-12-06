@@ -285,41 +285,41 @@ export type BuyCost = {
 export const acquisition = {
   label: "The buy",
   heading: "They cannot pay the tax. You can buy the building.",
-  dek: "Southern Park is not listed. That is not the same as unavailable. Kohan Retail bought it in December 2024 for a 14.9% yield, and eighteen months later the taxes were delinquent again, with an anchor giving notice. A trader holding that is not an operator holding a town — he is a seller holding out for a clean exit. So the option is not a favor asked of a landlord. It is an exit handed to someone who needs one.",
+  dek: "Southern Park is not listed. That is not the same as unavailable. Kohan Retail bought it in December 2024 for a 14.9% yield, and eighteen months later the taxes were delinquent again, with an anchor giving notice. A trader holding that is not an operator holding a town — he is a seller holding out for a clean exit. So the option is not a favor asked of a landlord. It is an exit handed to someone who needs one, priced under what he paid, because the risk moves to me the day the deed records.",
   ladder: [
     {
       key: "open",
       label: "Open",
-      amount: "$21,500,000",
-      foot: "$27.04 a rentable foot",
-      cap: "16.0% on NOI after Macy's",
-      note: "Eleven percent under their basis, which is what the last two years cost: the tax went delinquent, the general manager quit, Macy's gave notice.",
+      amount: "$18,500,000",
+      foot: "$23.26 a rentable foot",
+      cap: "18.6% on NOI after Macy's",
+      note: "$5.6 million under what Kohan paid, which is what the last two years cost them: the tax went delinquent, the general manager quit, Macy's gave notice. It is a trader's number for a building that has started to hurt.",
       tag: "assumed" as Tag,
       source: ["auditor", "bjd_sale"] as SourceId[],
     },
     {
       key: "sign",
       label: "Expected to sign",
-      amount: "$24,100,000",
-      foot: "$30.31 a rentable foot",
-      cap: "14.3% on NOI after Macy's",
-      note: "Their exact basis, to the dollar. The one price a seller can take to his lender without booking a loss, and the one that clears the tax before the deed records.",
-      tag: "sourced" as Tag,
+      amount: "$21,500,000",
+      foot: "$27.04 a rentable foot",
+      cap: "16.0% on NOI after Macy's",
+      note: "$2.6 million under their basis, and the highest number I will pay. It clears the tax, retires the purchase paper if the loan is where I think it is, and lets the seller book a loss he can set against gains elsewhere.",
+      tag: "assumed" as Tag,
       source: ["auditor", "bjd_sale", "wkbn"] as SourceId[],
     },
     {
       key: "walk",
       label: "Walk away above",
-      amount: "$27,000,000",
-      foot: "$33.95 a rentable foot",
-      cap: "12.8% on NOI after Macy's",
-      note: "All in, that is $33.8 million for a 10.2% yield. Past it you are paying Class A money for a 1970s mall in Boardman, and the plan stops being a business.",
+      amount: "$23,000,000",
+      foot: "$28.92 a rentable foot",
+      cap: "15.0% on NOI after Macy's",
+      note: "All in, that is $29.7 million for an 11.6% yield. Past it you are paying December 2024 money for a mall that has since lost its general manager and its Macy's, and the plan stops being a business.",
       tag: "assumed" as Tag,
       source: ["auditor", "loopnet"] as SourceId[],
     },
   ] as Rung[],
   buildNote:
-    "A mall is bought at the table and paid for in the parking lot. These are the four things $24.1 million does not include.",
+    "A mall is bought at the table and paid for in the parking lot. These are the four things $21.5 million does not include.",
   build: [
     {
       line: "Property tax, three quarters behind",
@@ -351,10 +351,10 @@ export const acquisition = {
     },
   ] as BuyCost[],
   buildTotal: "$6,717,474",
-  allIn: "$30,817,474",
-  allInYield: "11.2%",
+  allIn: "$28,217,474",
+  allInYield: "12.2%",
   buildBasis:
-    "$3,446,349 is the restated $3,580,077 less Macy's $133,728 — the mall's income with the box dark. At $30.8 million all in that is an 11.2% yield before the box earns a dollar, and the box is the part with the plan.",
+    "$3,446,349 is the restated $3,580,077 less Macy's $133,728 — the mall's income with the box dark. At $28.2 million all in that is a 12.2% yield before the box earns a dollar, and the box is the part with the plan.",
   terms: [
     {
       k: "01",
@@ -362,11 +362,11 @@ export const acquisition = {
     },
     {
       k: "02",
-      t: "Arrears and costs to me, so the seller nets the full $24.1 million and the county is paid at the table.",
+      t: "Arrears and costs to me, so the seller nets the full $21.5 million and the county is paid at the table.",
     },
     {
       k: "03",
-      t: "If the mortgage is above $24.1 million, the offer converts to a discounted payoff with the lender. A bank holding Boardman paper will take par minus something over owning the mall.",
+      t: "If the mortgage is above $21.5 million, the offer converts to a discounted payoff with the lender. A bank holding Boardman paper will take par minus something over owning the mall.",
     },
     {
       k: "04",
@@ -376,9 +376,13 @@ export const acquisition = {
       k: "05",
       t: "Second box, separate paper: the former Dillard's, 180,000 sq ft, empty since May 2019. Cafaro paid $8.92 million in 2019. Offer $6.0 million.",
     },
+    {
+      k: "06",
+      t: "Under his basis on purpose. A trader who bought at the top, lost his general manager and watched the tax go delinquent wants a write-off he can set against gains elsewhere, not a premium he has to defend to a lender.",
+    },
   ],
   punch:
-    "I am not guessing about the price. It is their basis, it clears the tax, and it is the only number a seller in arrears can say yes to without explaining himself. What I cannot see from the outside is the loan balance, and that is the number the whole offer hangs on. Ask for it on the first call — and if it is above basis, go to the lender. A discounted payoff is cheaper than a bidding war and faster than a foreclosure.",
+    "I am not bidding against December 2024. Kohan paid $24.1 million for this mall before the tax went delinquent, before the general manager quit, before Macy's gave notice. A seller in that position does not need a premium; he needs a loss he can use and a buyer who closes in forty-five days without a bank in the middle. So the number is under his basis and it stays there. It clears the tax, and it is the price a trader can say yes to in a room where nobody asks him to defend last year's purchase. What I cannot see from the outside is the loan balance, and that is what the whole offer hangs on. Ask for it on the first call — and if it is above my number, go to the lender. A discounted payoff is cheaper than a bidding war and faster than a foreclosure.",
 };
 
 export type OperatorRole = {
@@ -669,7 +673,7 @@ export const economics = {
   revenueTotal: "$246,400",
   gap: "-$98,800",
   read:
-    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same math clear the gap twice over. Buying the building instead of leasing the floor changes the arithmetic again: $24.1 million, all cash, and the rent question stops being a question.",
+    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same math clear the gap twice over. Buying the building instead of leasing the floor changes the arithmetic again: $21.5 million, all cash, and the rent question stops being a question.",
 };
 
 export type Lesson = {
@@ -772,7 +776,7 @@ export const ask = {
     {
       key: "D",
       title: "The building, at their number",
-      body: "If the pilot holds, the offer is $24,100,000 all cash for the buildings and land — Kohan's own basis, the number that clears the tax. Strike can take the site and I keep the operating risk, or you take the floor and leave me the paper. Either way the price is set before we meet.",
+      body: "If the pilot holds, the offer is $21,500,000 all cash for the buildings and land — $2.6 million under what Kohan paid, because the anchor is leaving and the tax is unpaid. Strike can take the site and I keep the operating risk, or you take the floor and leave me the paper. Either way the price is set before we meet.",
     },
   ],
   contact: "Reply in the thread this link arrived in, or open an issue on",
@@ -780,7 +784,7 @@ export const ask = {
 
 export const unverified = [
   "Whether Macy's actually vacates in March 2027 or renews again, as it already has once.",
-  "The balance on the mortgage Kohan used to buy the building. It decides whether $24.1 million clears the debt or needs a lender's consent, and it is the one number the whole offer hangs on.",
+  "The balance on the mortgage Kohan used to buy the building. It decides whether $21.5 million clears the debt or needs a lender's consent, and it is the one number the whole offer hangs on.",
   "Whether Kohan will sell at any price. They are traders, but a trader with a loan can also refinance and wait for a better year.",
   "The rent roll for the 346,528 sq ft of shop space, so the real spread on a sublease is unknown.",
   "Whether the Cafaro reciprocal easement, or Cafaro's own plans for the Dillard's box, blocks a maker floor on that side of the mall.",
