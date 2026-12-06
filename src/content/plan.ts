@@ -285,7 +285,7 @@ export type BuyCost = {
 export const acquisition = {
   label: "The buy",
   heading: "They cannot pay the tax. You can buy the building.",
-  dek: "Southern Park is not listed. That is not the same as unavailable. Kohan Retail bought it in December 2024 for a 14.9% yield, and eighteen months later the taxes were delinquent again, with an anchor giving notice. A trader holding that is not an operator holding a town — he is a seller holding out for a clean exit. So the option is not a favour asked of a landlord. It is an exit handed to someone who needs one.",
+  dek: "Southern Park is not listed. That is not the same as unavailable. Kohan Retail bought it in December 2024 for a 14.9% yield, and eighteen months later the taxes were delinquent again, with an anchor giving notice. A trader holding that is not an operator holding a town — he is a seller holding out for a clean exit. So the option is not a favor asked of a landlord. It is an exit handed to someone who needs one.",
   ladder: [
     {
       key: "open",
@@ -412,7 +412,7 @@ export const operators = {
       role: "The operator",
       who: "Cafaro Company",
       where: "Niles, Ohio · 50+ properties · 30M sq ft in 14 states",
-      what: "Three generations, privately held, one of the largest privately held shopping-centre owners in the country, and a specialist in exactly this size of market. Co-developed Southern Park in 1969 and sold its 35% to DeBartolo. Owns the dead Dillard's box next door and has said publicly it wants it used.",
+      what: "Three generations, privately held, one of the largest privately held shopping-center owners in the country, and a specialist in exactly this size of market. Co-developed Southern Park in 1969 and sold its 35% to DeBartolo. Owns the dead Dillard's box next door and has said publicly it wants it used.",
       why: "Half an hour from the property, seventy-five years in middle-market malls, and the only party at the table who already owns a piece of the site. Property management and leasing go to them under a fee on collections.",
       tag: "sourced" as Tag,
       source: ["cafaro", "cafaro_props", "eastwood", "wfmj_dillards"] as SourceId[],
@@ -481,7 +481,7 @@ export const operators = {
 export const idea = {
   label: "The idea",
   heading: "Strike Hall: a maker floor with a camera in front of it.",
-  dek: "Not a store. Not a bar. Not an onboarding centre. A working floor where eight local businesses make and sell real things, one room where the shows get made, and one till where every sale settles on Strike.",
+  dek: "Not a store. Not a bar. Not an onboarding center. A working floor where eight local businesses make and sell real things, one room where the shows get made, and one till where every sale settles on Strike.",
   parts: [
     {
       n: "01",
@@ -608,7 +608,7 @@ export const shows = {
       title: "Revival",
       with: "Lazarus Labs",
       format: "One dead patent a month, rebuilt on the bench, sold at the till",
-      why: "A monthly drop with a plot. This is the show that compounds into a catalogue.",
+      why: "A monthly drop with a plot. This is the show that compounds into a catalog.",
     },
   ],
 };
@@ -669,7 +669,7 @@ export const economics = {
   revenueTotal: "$246,400",
   gap: "-$98,800",
   read:
-    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same maths clear the gap twice over. Buying the building instead of leasing the floor changes the arithmetic again: $24.1 million, all cash, and the rent question stops being a question.",
+    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same math clear the gap twice over. Buying the building instead of leasing the floor changes the arithmetic again: $24.1 million, all cash, and the rent question stops being a question.",
 };
 
 export type Lesson = {
