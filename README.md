@@ -30,9 +30,9 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
    bay and the till, plus the unit list.
 6. **The shows** — four formats, each shot on the floor it is about.
 7. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
-   78/12/10 and settled in 1.4 seconds. Synthetic, and labelled as such.
+   78/12/10 and settled in 1.4 seconds. Synthetic, and labeled as such.
 8. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
-   gap, and the maths for why the full box closes it.
+   gap, and the math for why the full box closes it.
 9. **The lessons** — the four ways this idea has already died elsewhere.
 10. **The gates** — four dated checkpoints, starting with the mortgage balance,
     each written to be failed.
