@@ -1271,7 +1271,7 @@ main > section {
 
 .month-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -1530,6 +1530,299 @@ main > section {
   color: #4d5157;
 }
 
+/* -------------------------------------------------------------------- buy */
+
+.price-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: var(--rule);
+  border-bottom: var(--rule);
+}
+
+.rung {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 20px 18px;
+  border-right: var(--rule);
+}
+
+.rung:first-child {
+  padding-left: 0;
+}
+
+.rung:last-child {
+  border-right: 0;
+}
+
+.rung--sign {
+  background: var(--panel);
+  box-shadow: inset 0 2px 0 var(--signal);
+}
+
+.rung-label {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.rung--sign .rung-label {
+  color: var(--signal);
+}
+
+.rung-amount {
+  font-family: var(--sign);
+  font-size: clamp(24px, 2.9vw, 38px);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.rung-meta {
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dim);
+  line-height: 1.5;
+}
+
+.rung-note {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--dim);
+  margin-top: 4px;
+}
+
+.rung-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.buy-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.8fr);
+  gap: clamp(20px, 3.2vw, 44px);
+  margin-top: clamp(28px, 4vw, 44px);
+  align-items: start;
+}
+
+.buy-h {
+  font-family: var(--sign);
+  font-weight: 400;
+  font-size: clamp(20px, 2.2vw, 28px);
+  letter-spacing: 0;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.buy-sub {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--dim);
+  max-width: 58ch;
+  margin-bottom: 16px;
+}
+
+.build-list {
+  border-top: var(--rule);
+}
+
+.build-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 4px 10px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line-soft);
+  align-items: baseline;
+}
+
+.build-line,
+.build-amount {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.build-note {
+  grid-column: 1 / -1;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--faint);
+}
+
+.build-total {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  border-top: var(--rule);
+  border-bottom: var(--rule);
+}
+
+.build-total > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 18px 12px 0;
+  margin-right: 18px;
+  border-right: 1px solid var(--line);
+}
+
+.build-total > div:last-child {
+  border-right: 0;
+  margin-right: 0;
+}
+
+.build-total dt {
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.build-total dd {
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+
+.build-total dd.strong {
+  color: var(--signal);
+}
+
+.build-basis {
+  margin-top: 12px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--faint);
+  max-width: 66ch;
+}
+
+.buy-terms {
+  padding: 20px;
+  border: var(--rule);
+  background: var(--panel);
+}
+
+.buy-terms ol {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.buy-terms li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.buy-terms li .mono {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--signal);
+  padding-top: 3px;
+}
+
+.buy-terms li p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--dim);
+}
+
+/* --------------------------------------------------------------- operators */
+
+.op-list {
+  border-top: var(--rule);
+}
+
+.op {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 0.8fr) minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 6px 18px;
+  padding: 20px 0;
+  border-bottom: var(--rule);
+  align-items: start;
+}
+
+.op-n {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--faint);
+  padding-top: 3px;
+}
+
+.op-role {
+  display: block;
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--signal);
+}
+
+.op-who h3 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  margin: 6px 0 4px;
+}
+
+.op-where {
+  display: block;
+  font-size: 9.5px;
+  letter-spacing: 0.04em;
+  line-height: 1.55;
+  color: var(--faint);
+}
+
+.op-what,
+.op-why {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--dim);
+}
+
+.op-why {
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.op-meta {
+  grid-column: 2 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.op-notes {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  border: 1px dashed var(--line);
+}
+
+.op-notes li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 10px;
+}
+
+.op-notes li .mono {
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--signal);
+  padding-top: 3px;
+}
+
+.op-notes li p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--dim);
+  max-width: 78ch;
+}
+
 /* ----------------------------------------------------------------- reveal */
 
 .reveal {
@@ -1574,6 +1867,16 @@ main > section {
     grid-column: 2;
     justify-content: flex-start;
   }
+
+  .op {
+    grid-template-columns: 34px minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .op-why {
+    grid-column: 2 / -1;
+    padding-left: 0;
+    border-left: 0;
+  }
 }
 
 @media (max-width: 900px) {
@@ -1582,8 +1885,26 @@ main > section {
   .money-grid,
   .lesson-grid,
   .appendix-grid,
-  .idea-grid {
+  .idea-grid,
+  .buy-split,
+  .price-board {
     grid-template-columns: 1fr;
+  }
+
+  .rung,
+  .rung:first-child {
+    padding: 16px 0;
+    border-right: 0;
+    border-bottom: var(--rule);
+  }
+
+  .rung:last-child {
+    border-bottom: 0;
+  }
+
+  .rung--sign {
+    padding-left: 16px;
+    box-shadow: inset 2px 0 0 var(--signal);
   }
 
   .figure-grid {
@@ -1653,6 +1974,26 @@ main > section {
 
   .file-meta {
     grid-column: 1;
+  }
+
+  .op {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+
+  .op-what,
+  .op-why,
+  .op-meta {
+    grid-column: 2;
+    padding-left: 0;
+  }
+
+  .build-total > div {
+    padding-right: 14px;
+    margin-right: 14px;
+  }
+
+  .build-total dd {
+    font-size: 15px;
   }
 
   .till-head {
