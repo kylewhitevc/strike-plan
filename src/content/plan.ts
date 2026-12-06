@@ -142,6 +142,36 @@ export const sources = {
     date: "2023-09-27",
     note: "263 net-new bitcoin users from a one-week pop-up",
   },
+  wkbn: {
+    label: "WKBN — $24.1 million sale recorded for Southern Park Mall",
+    url: "https://www.wkbn.com/news/local-news/boardman-news/24-1-million-sale-recorded-for-southern-park-mall/",
+    date: "2024-12-30",
+    note: "Buyer is a Kohan entity; Kohan owns 27 malls nationally",
+  },
+  cafaro: {
+    label: "Cafaro Company — about the company",
+    url: "https://www.cafarocompany.com/about",
+    date: "2026",
+    note: "75 years, 50+ properties, 30M sq ft developed across 14 states",
+  },
+  cafaro_props: {
+    label: "Cafaro Company — property portfolio",
+    url: "https://www.cafarocompany.com/wp-content/uploads/Cafaro_Properties.pdf",
+    date: "2026-06-24",
+    note: "Super-regional mall list by state; Niles, Ohio headquarters",
+  },
+  eastwood: {
+    label: "Eastwood Mall — Cafaro Co. at 75: a vision realized",
+    url: "https://www.eastwoodmall.com/press-releases/4586-Cafaro-Co-at-75-A-Vision-Realized",
+    date: "2024-06-18",
+    note: "Co-developed Southern Park in 1969; sold its 35% stake to DeBartolo",
+  },
+  tribtoday: {
+    label: "Tribune Chronicle — Cafaro Co. buys Dillard's in Boardman",
+    url: "https://www.tribtoday.com/news/local-news/2019/02/cafaro-co-buys-dillards-in-boardman",
+    date: "2019-02-16",
+    note: "$8.92M for the 180,000 sq ft box, closed the day Dillard's announced",
+  },
 } as const;
 
 export type SourceId = keyof typeof sources;
@@ -231,6 +261,221 @@ export const theFile = {
   ],
   punch:
     "A landlord with a tax bill, an anchor leaving in fifteen months and no rent roll to defend will take a meeting about anything that pays rent and brings people through the door. That is the opening, and it is not a metaphor.",
+};
+
+export type Rung = {
+  key: string;
+  label: string;
+  amount: string;
+  foot: string;
+  cap: string;
+  note: string;
+  tag: Tag;
+  source: SourceId[];
+};
+
+export type BuyCost = {
+  line: string;
+  amount: string;
+  note: string;
+  tag: Tag;
+  source: SourceId[];
+};
+
+export const acquisition = {
+  label: "The buy",
+  heading: "They cannot pay the tax. You can buy the building.",
+  dek: "Southern Park is not listed. That is not the same as unavailable. Kohan Retail bought it in December 2024 for a 14.9% yield, and eighteen months later the taxes were delinquent again, with an anchor giving notice. A trader holding that is not an operator holding a town — he is a seller holding out for a clean exit. So the option is not a favour asked of a landlord. It is an exit handed to someone who needs one.",
+  ladder: [
+    {
+      key: "open",
+      label: "Open",
+      amount: "$21,500,000",
+      foot: "$27.04 a rentable foot",
+      cap: "16.0% on NOI after Macy's",
+      note: "Eleven percent under their basis, which is what the last two years cost: the tax went delinquent, the general manager quit, Macy's gave notice.",
+      tag: "assumed" as Tag,
+      source: ["auditor", "bjd_sale"] as SourceId[],
+    },
+    {
+      key: "sign",
+      label: "Expected to sign",
+      amount: "$24,100,000",
+      foot: "$30.31 a rentable foot",
+      cap: "14.3% on NOI after Macy's",
+      note: "Their exact basis, to the dollar. The one price a seller can take to his lender without booking a loss, and the one that clears the tax before the deed records.",
+      tag: "sourced" as Tag,
+      source: ["auditor", "bjd_sale", "wkbn"] as SourceId[],
+    },
+    {
+      key: "walk",
+      label: "Walk away above",
+      amount: "$27,000,000",
+      foot: "$33.95 a rentable foot",
+      cap: "12.8% on NOI after Macy's",
+      note: "All in, that is $33.8 million for a 10.2% yield. Past it you are paying Class A money for a 1970s mall in Boardman, and the plan stops being a business.",
+      tag: "assumed" as Tag,
+      source: ["auditor", "loopnet"] as SourceId[],
+    },
+  ] as Rung[],
+  buildNote:
+    "A mall is bought at the table and paid for in the parking lot. These are the four things $24.1 million does not include.",
+  build: [
+    {
+      line: "Property tax, three quarters behind",
+      amount: "$338,839",
+      note: "Paid at closing, so the lien is gone before anything transfers. Non-negotiable, and the reason the seller will talk.",
+      tag: "sourced" as Tag,
+      source: ["wfmj_tax"] as SourceId[],
+    },
+    {
+      line: "Deferred capex, 795,227 sq ft at $5.00",
+      amount: "$3,976,135",
+      note: "Roof, HVAC, paving, dock doors. Nothing here has been replaced on a harvest schedule, and a maker floor cannot open over a leaking roof.",
+      tag: "assumed" as Tag,
+      source: ["loopnet"] as SourceId[],
+    },
+    {
+      line: "The box, 40,000 sq ft at $45 a foot",
+      amount: "$1,800,000",
+      note: "Landlord work, not tenant work, at the same rate used for the pilot in the numbers section. Lights in the ceiling, because the camera is the design brief.",
+      tag: "assumed" as Tag,
+      source: ["loopnet"] as SourceId[],
+    },
+    {
+      line: "Closing, title and transfer at 2.5%",
+      amount: "$602,500",
+      note: "Ohio transfer tax, title, survey, legal. Cheap relative to the rest, and the first thing a seller asks the buyer to eat.",
+      tag: "assumed" as Tag,
+      source: [] as SourceId[],
+    },
+  ] as BuyCost[],
+  buildTotal: "$6,717,474",
+  allIn: "$30,817,474",
+  allInYield: "11.2%",
+  buildBasis:
+    "$3,446,349 is the restated $3,580,077 less Macy's $133,728 — the mall's income with the box dark. At $30.8 million all in that is an 11.2% yield before the box earns a dollar, and the box is the part with the plan.",
+  terms: [
+    {
+      k: "01",
+      t: "All cash, forty-five days, no financing contingency. Kohan's model is speed and yield; a bank in the middle makes it neither.",
+    },
+    {
+      k: "02",
+      t: "Arrears and costs to me, so the seller nets the full $24.1 million and the county is paid at the table.",
+    },
+    {
+      k: "03",
+      t: "If the mortgage is above $24.1 million, the offer converts to a discounted payoff with the lender. A bank holding Boardman paper will take par minus something over owning the mall.",
+    },
+    {
+      k: "04",
+      t: "$500,000 earnest, hard after ten days. No inspection outs, because the inspection is the price.",
+    },
+    {
+      k: "05",
+      t: "Second box, separate paper: the former Dillard's, 180,000 sq ft, empty since May 2019. Cafaro paid $8.92 million in 2019. Offer $6.0 million.",
+    },
+  ],
+  punch:
+    "I am not guessing about the price. It is their basis, it clears the tax, and it is the only number a seller in arrears can say yes to without explaining himself. What I cannot see from the outside is the loan balance, and that is the number the whole offer hangs on. Ask for it on the first call — and if it is above basis, go to the lender. A discounted payoff is cheaper than a bidding war and faster than a foreclosure.",
+};
+
+export type OperatorRole = {
+  key: string;
+  role: string;
+  who: string;
+  where: string;
+  what: string;
+  why: string;
+  tag: Tag;
+  source: SourceId[];
+};
+
+export const operators = {
+  label: "The operators",
+  heading: "Buy the asset. Hire the people who already run malls.",
+  dek: "I can build a floor and shoot four shows. I cannot lease 962,787 square feet, and pretending otherwise is how a good idea becomes an empty building with good lighting. So this is three signatures: the property, the operator, the rail. Everyone at the table already does the job they would be hired to do.",
+  roles: [
+    {
+      key: "01",
+      role: "The seller",
+      who: "Kohan Retail Investment Group",
+      where: "27 malls · New York",
+      what: "Bought Southern Park for $24.1 million in December 2024 through Southern Park Mall Realty Holding. Kohan buys malls to harvest rent, and other Kohan towns have reported the same pattern of falling behind on taxes and bills.",
+      why: "They are traders, not operators. A trader with a delinquent tax bill and an anchor leaving is a seller whether or not there is a sign on the door.",
+      tag: "sourced" as Tag,
+      source: ["wkbn", "bjd_sale"] as SourceId[],
+    },
+    {
+      key: "02",
+      role: "The operator",
+      who: "Cafaro Company",
+      where: "Niles, Ohio · 50+ properties · 30M sq ft in 14 states",
+      what: "Three generations, privately held, one of the largest privately held shopping-centre owners in the country, and a specialist in exactly this size of market. Co-developed Southern Park in 1969 and sold its 35% to DeBartolo. Owns the dead Dillard's box next door and has said publicly it wants it used.",
+      why: "Half an hour from the property, seventy-five years in middle-market malls, and the only party at the table who already owns a piece of the site. Property management and leasing go to them under a fee on collections.",
+      tag: "sourced" as Tag,
+      source: ["cafaro", "cafaro_props", "eastwood", "wfmj_dillards"] as SourceId[],
+    },
+    {
+      key: "03",
+      role: "The anchors",
+      who: "JCPenney · Cinemark · Macy's",
+      where: "261,996 · 37,500 · 186,703 sq ft",
+      what: "$200,000, $525,000 and $133,728 a year respectively, JCPenney and Cinemark papered to 2031. A quarter of the mall's income is three tenants who have been there for decades.",
+      why: "Nothing in this plan touches them. The floor goes into shop space and the box, which is where the vacancy already is.",
+      tag: "quoted" as Tag,
+      source: ["loopnet"] as SourceId[],
+    },
+    {
+      key: "04",
+      role: "The makers",
+      who: "Eight units, already trading",
+      where: "3,200 sq ft pilot · 40,000 sq ft of box",
+      what: "Gantry, Luce, EREDO and Tenor, Steel & Soil, Palio, Lazarus Labs, Mahoning Markdown, Crane. All within thirty miles, all with a Tuesday business: repairs, setting, tailoring, food, resale.",
+      why: "They are the tenants, the content and the reason the floor is not a stage set. They pay rent, which is the only kind of tenant that counts.",
+      tag: "assumed" as Tag,
+      source: [] as SourceId[],
+    },
+    {
+      key: "05",
+      role: "The studio",
+      who: "In-house, behind the till",
+      where: "Four shows a week · one edit bay",
+      what: "Barstool's Chicago build is the design brief: 40,000 sq ft where every foot is a set, a dozen studios and no producer between the camera and the person. PubKey in DC is the operating precedent that did not close.",
+      why: "The film is the only asset that compounds, so it does not get outsourced to an agency that bills by the day and leaves with the drive.",
+      tag: "sourced" as Tag,
+      source: ["barstool_hq", "pubkey"] as SourceId[],
+    },
+    {
+      key: "06",
+      role: "The rail",
+      who: "Strike",
+      where: "One terminal per bench · dollars or sats",
+      what: "The price is quoted both ways, the maker is paid on scan, and the receipt is public. Strike's only retail today is one hat, one hoodie and one tee, sold online.",
+      why: "962,787 square feet of merchant acquisition with a camera in front of it. That is the part a podcast cannot hand you.",
+      tag: "sourced" as Tag,
+      source: ["strike_store", "strike_metrics"] as SourceId[],
+    },
+  ] as OperatorRole[],
+  notes: [
+    {
+      k: "01",
+      t: "Operating agreement, not a joint venture. Cafaro runs management and leasing for a fee on collections and keeps the leasing commissions; the upside on the box stays with the owner. No partner to outvote on the thing that matters.",
+    },
+    {
+      k: "02",
+      t: "If Cafaro will not take the assignment, the fallback is one of the three national shops that take Class B mall work — JLL, CBRE, Spinoso. It costs a fee and a flight, and the price has to come down to pay for the distance.",
+    },
+    {
+      k: "03",
+      t: "The till is the only system that gets specified twice: once as a merchant terminal on the floor, once as the settlement rail for the mall's own rent. Strike prices both or neither.",
+    },
+    {
+      k: "04",
+      t: "One signature nobody expects: Cafaro selling the Dillard's box. Same call, same meeting, 180,000 dead square feet on the other side of the deal — and they have said out loud they want it used.",
+    },
+  ],
 };
 
 export const idea = {
@@ -424,7 +669,7 @@ export const economics = {
   revenueTotal: "$246,400",
   gap: "-$98,800",
   read:
-    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same maths clear the gap twice over.",
+    "Year one loses about a hundred grand. That is the price of a year of content, a lease, and a paying customer base in a market Strike cannot reach with a podcast. The box is where it turns: at $0.72 a foot, 40,000 sq ft of the Macy's space costs $28,650 a year, and twenty-four benches at the same maths clear the gap twice over. Buying the building instead of leasing the floor changes the arithmetic again: $24.1 million, all cash, and the rent question stops being a question.",
 };
 
 export type Lesson = {
@@ -476,6 +721,13 @@ export type Month = {
 
 export const months: Month[] = [
   {
+    code: "G0",
+    window: "45 days",
+    title: "The note",
+    gate: "Kohan produces the loan balance, or the offer goes to the lender instead. No balance, no term sheet, and no diligence spend on a building I cannot price.",
+    metric: "One number: dollars outstanding on the mortgage.",
+  },
+  {
     code: "G1",
     window: "30 days",
     title: "A number on paper",
@@ -517,14 +769,21 @@ export const ask = {
       title: "First right on the box",
       body: "If the gates hold, Strike gets the naming on 40,000 sq ft in March 2027: Strike Hall, Southern Park. If they do not, you spent a marketing quarter and kept the film.",
     },
+    {
+      key: "D",
+      title: "The building, at their number",
+      body: "If the pilot holds, the offer is $24,100,000 all cash for the buildings and land — Kohan's own basis, the number that clears the tax. Strike can take the site and I keep the operating risk, or you take the floor and leave me the paper. Either way the price is set before we meet.",
+    },
   ],
   contact: "Reply in the thread this link arrived in, or open an issue on",
 };
 
 export const unverified = [
   "Whether Macy's actually vacates in March 2027 or renews again, as it already has once.",
+  "The balance on the mortgage Kohan used to buy the building. It decides whether $24.1 million clears the debt or needs a lender's consent, and it is the one number the whole offer hangs on.",
+  "Whether Kohan will sell at any price. They are traders, but a trader with a loan can also refinance and wait for a better year.",
   "The rent roll for the 346,528 sq ft of shop space, so the real spread on a sublease is unknown.",
-  "Whether the Cafaro reciprocal easement blocks a maker floor near the Dillard's box.",
+  "Whether the Cafaro reciprocal easement, or Cafaro's own plans for the Dillard's box, blocks a maker floor on that side of the mall.",
   "Foot traffic. Nobody publishes it, and the landlord's own 95% claim does not reconcile with the broker listing.",
 ];
 
