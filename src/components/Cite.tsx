@@ -22,6 +22,11 @@ const SHORT: Record<SourceId, string> = {
   bitcoin_park: "scene",
   solana_spaces: "coindesk",
   cashapp: "nve",
+  wkbn: "wkbn",
+  cafaro: "cafaro",
+  cafaro_props: "cafaro",
+  eastwood: "eastwood",
+  tribtoday: "trib",
 };
 
 /** A source chip. Public record, offering file, or broker listing. */

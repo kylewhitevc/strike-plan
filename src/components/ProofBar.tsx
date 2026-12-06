@@ -1,10 +1,12 @@
-import { economics, figures, theFile, unverified } from "../content/plan";
+import { acquisition, economics, figures, theFile, unverified } from "../content/plan";
 
 /** Counted from the data, never written by hand. */
 export function ProofBar() {
   const tagged = [
     ...figures,
     ...theFile.rows,
+    ...acquisition.ladder,
+    ...acquisition.build,
     ...economics.costs,
     ...economics.revenue,
   ];

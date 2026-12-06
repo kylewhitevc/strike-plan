@@ -1,12 +1,14 @@
 import { useScrollReveal } from "./lib/useScrollReveal";
 import { ProofBar } from "./components/ProofBar";
-import { FloorSection, Idea, TheFile } from "./components/Sections";
+import { FloorSection, Idea, TheFile, TheBuy, Operators } from "./components/Sections";
 import { Shows, Numbers, Lessons, Months, Ask, Appendix, Footer } from "./components/Sections";
 import { Till } from "./components/Till";
 import { meta, till } from "./content/plan";
 
 const nav = [
   ["#file", "The file"],
+  ["#buy", "The buy"],
+  ["#operators", "Operators"],
   ["#floor", "The floor"],
   ["#shows", "Shows"],
   ["#till", "Till"],
@@ -21,6 +23,8 @@ const ticker = [
   "LEASE ENDS MARCH 2027",
   "$12.00 NNN ASKING",
   "14.9% YIELD ON THE BASIS",
+  "OFFER $24.1M · ALL CASH",
+  "$338,839 OWED IN TAX",
 ];
 
 export default function App() {
@@ -61,14 +65,18 @@ export default function App() {
                 <br />
                 in March.
               </h1>
-              <p className="hero-said">I want the box.</p>
+              <p className="hero-said">I want the box, then the building.</p>
               <p className="hero-dek">
                 186,703 square feet at $0.72 a foot, in a mall that just traded at a 14.9% yield to a
                 landlord behind on his taxes. Fill it with the makers who already exist within thirty
-                miles, put a camera in front of the benches, and put every sale through Strike.
+                miles, put a camera in front of the benches, and put every sale through Strike. Or buy
+                the whole thing for $24.1 million — their own basis — and stop paying rent to anyone.
               </p>
               <div className="hero-actions">
-                <a className="btn btn-solid" href="#floor">
+                <a className="btn btn-solid" href="#buy">
+                  The $24.1M offer
+                </a>
+                <a className="btn" href="#floor">
                   See the floor
                 </a>
                 <a className="btn" href="#numbers">
@@ -93,6 +101,14 @@ export default function App() {
                   <dd>Strike at every bench, maker paid on scan</dd>
                 </div>
                 <div>
+                  <dt>buy</dt>
+                  <dd>$24,100,000 all cash, 45 days, tax cleared at closing</dd>
+                </div>
+                <div>
+                  <dt>operator</dt>
+                  <dd>Cafaro runs the property; the studio stays in-house</dd>
+                </div>
+                <div>
                   <dt>ask</dt>
                   <dd>$150,000 and one episode</dd>
                 </div>
@@ -108,6 +124,8 @@ export default function App() {
         </section>
 
         <TheFile />
+        <TheBuy />
+        <Operators />
         <Idea />
         <FloorSection />
         <Shows />
@@ -115,7 +133,7 @@ export default function App() {
         <section className="section" id="till">
           <div className="section-head reveal">
             <span className="label">
-              <span className="label-n">05</span> {till.label}
+              <span className="label-n">07</span> {till.label}
             </span>
             <h2>{till.heading}</h2>
             <p className="dek">{till.dek}</p>
