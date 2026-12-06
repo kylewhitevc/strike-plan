@@ -3,8 +3,8 @@
 A proposal for Jack Mallers and Strike: take the 186,703 sq ft Macy's box at
 Southern Park Mall when the lease ends in March 2027, put eight local makers on
 the floor, put a camera in front of the benches, and put every sale through
-Strike — or buy the whole mall from Kohan for their own basis, $24.1 million all
-cash, and stop paying rent to anyone.
+Strike — or buy the whole mall from Kohan for $21.5 million, under what they
+paid, and stop paying rent to anyone.
 
 The page is the work sample, so it follows its own rule: every number carries a
 tag — `sourced` to a public record, `quoted` from an offering file or broker
@@ -19,9 +19,10 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
 
 1. **The file** — the acquisition numbers, from the recorded transfer to the
    tax arrears, including the box that is not for sale (Dillard's, Cafaro's).
-2. **The buy** — a price board: open at $21.5M, sign at $24.1M (Kohan's own
-   basis), walk above $27.0M. Then the $6.7M the price does not include, the
-   $30.8M all-in, an 11.2% yield with the box dark, and the five terms.
+2. **The buy** — a price board: open at $18.5M, sign at $21.5M, walk above
+   $23.0M, every rung under Kohan's $24.1M basis. Then the $6.7M the price does
+   not include, the $28.2M all-in, a 12.2% yield with the box dark, and the six
+   terms.
 3. **The operators** — who signs what: Kohan sells, Cafaro runs the property
    from half an hour away, the anchors stay, the makers pay rent, the studio
    stays in-house, Strike takes the rail.
@@ -37,7 +38,7 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
 10. **The gates** — four dated checkpoints, starting with the mortgage balance,
     each written to be failed.
 11. **The ask** — twenty minutes, $150,000, first right on the box, and the
-    building at $24.1M if the pilot holds.
+    building at $21.5M if the pilot holds.
 
 ## Stack
 

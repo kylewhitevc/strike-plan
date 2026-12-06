@@ -23,7 +23,7 @@ const ticker = [
   "LEASE ENDS MARCH 2027",
   "$12.00 NNN ASKING",
   "14.9% YIELD ON THE BASIS",
-  "OFFER $24.1M · ALL CASH",
+  "OFFER $21.5M · BELOW BASIS",
   "$338,839 OWED IN TAX",
 ];
 
@@ -70,11 +70,12 @@ export default function App() {
                 186,703 square feet at $0.72 a foot, in a mall that just traded at a 14.9% yield to a
                 landlord behind on his taxes. Fill it with the makers who already exist within thirty
                 miles, put a camera in front of the benches, and put every sale through Strike. Or buy
-                the whole thing for $24.1 million — their own basis — and stop paying rent to anyone.
+                the whole thing for $21.5 million — under what the last owner paid — and stop paying rent
+                to anyone.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-solid" href="#buy">
-                  The $24.1M offer
+                  The $21.5M offer
                 </a>
                 <a className="btn" href="#floor">
                   See the floor
@@ -102,7 +103,7 @@ export default function App() {
                 </div>
                 <div>
                   <dt>buy</dt>
-                  <dd>$24,100,000 all cash, 45 days, tax cleared at closing</dd>
+                  <dd>$21,500,000 all cash, 45 days, tax cleared at closing</dd>
                 </div>
                 <div>
                   <dt>operator</dt>
