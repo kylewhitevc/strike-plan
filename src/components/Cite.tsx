@@ -35,6 +35,11 @@ const SHORT: Record<SourceId, string> = {
   loneliness: "hhs",
   eia_ohio: "eia",
   hashprice: "hashindex",
+  base_austin: "austin",
+  megapack: "tesla",
+  irc48: "irc",
+  irs946: "irs",
+  pjm: "pjm",
 };
 
 /** A source chip. Public record, offering file, or broker listing. */
