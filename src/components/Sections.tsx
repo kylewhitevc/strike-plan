@@ -377,7 +377,7 @@ export function Numbers() {
     <section className="section" id="numbers">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">10</span> {economics.label}
+          <span className="label-n">11</span> {economics.label}
         </span>
         <h2>{economics.heading}</h2>
         <p className="dek">{economics.dek}</p>
@@ -430,7 +430,7 @@ export function Lessons() {
     <section className="section" id="lessons">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">11</span> Why this one does not die
+          <span className="label-n">12</span> Why this one does not die
         </span>
         <h2>Four things the last ten years taught.</h2>
         <p className="dek">
@@ -463,7 +463,7 @@ export function Months() {
     <section className="section" id="months">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">12</span> The gates
+          <span className="label-n">13</span> The gates
         </span>
         <h2>Four gates, written to be failed.</h2>
         <p className="dek">
@@ -496,7 +496,7 @@ export function Ask() {
     <section className="section" id="ask">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">13</span> {ask.label}
+          <span className="label-n">14</span> {ask.label}
         </span>
         <h2>{ask.heading}</h2>
       </div>
