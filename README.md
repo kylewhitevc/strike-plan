@@ -48,7 +48,7 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
 ## Stack
 
 TypeScript, React and hand-written CSS — the stack named in Strike's frontend
-posting (`jobs` in `src/content/plan.ts`). Vite builds it to static files.
+posting (`jobs` in `src/content/sources.ts`). Vite builds it to static files.
 
 ```bash
 npm install
@@ -56,8 +56,10 @@ npm run dev        # local preview
 npm run build      # typecheck (strict) then build to dist/
 ```
 
-All copy, sources and numbers live in [`src/content/plan.ts`](src/content/plan.ts).
-Editing that one file changes the page and the honesty counter together.
+All copy, sources and numbers live in [`src/content/`](src/content), split by
+section behind `plan.ts`, which re-exports all of it. Editing those files
+changes the page and the honesty counter together, and a new entry in
+`sources.ts` shows up in the appendix.
 
 ## Hosting: a NIP-5A nsite
 
