@@ -7,12 +7,14 @@ import {
   figures,
   footer,
   idea,
+  irl,
   lessons,
   meta,
   months,
   operators,
   shows,
   sources,
+  tenets,
   theFile,
   units,
   unverified,
@@ -274,12 +276,108 @@ export function Shows() {
   );
 }
 
+export function Irl() {
+  return (
+    <section className="section" id="irl">
+      <div className="section-head reveal">
+        <span className="label">
+          <span className="label-n">07</span> {irl.label}
+        </span>
+        <h2>{irl.heading}</h2>
+        <p className="dek">{irl.dek}</p>
+      </div>
+
+      <div className="figure-grid">
+        {irl.facts.map((fact) => (
+          <div className="figure reveal" key={fact.label}>
+            <span className="figure-value">{fact.value}</span>
+            <span className="figure-label">{fact.label}</span>
+            <div className="figure-foot">
+              <TagChip tag={fact.tag} />
+              <Cite ids={fact.source} />
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="irl-map">
+        {irl.surfaces.map((row) => (
+          <article className="irl-row reveal" key={row.surface}>
+            <span className="mono irl-surface">{row.surface}</span>
+            <p className="irl-need">
+              <span className="irl-k mono">what IRL needs</span>
+              {row.need}
+            </p>
+            <p className="irl-have">
+              <span className="irl-k mono">what the hall has</span>
+              {row.have}
+            </p>
+            <div className="irl-meta">
+              <TagChip tag={row.tag} />
+              {row.source.length ? <Cite ids={row.source} /> : null}
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div className="idea-grid irl-loop">
+        {irl.loop.map((step) => (
+          <article className="idea-part reveal" key={step.n}>
+            <span className="mono signal">{step.n}</span>
+            <h3>{step.title}</h3>
+            <p>{step.body}</p>
+          </article>
+        ))}
+      </div>
+
+      <p className="read reveal">{irl.read}</p>
+      <p className="punch reveal">{irl.punch}</p>
+    </section>
+  );
+}
+
+export function Tenets() {
+  return (
+    <section className="section" id="tenets">
+      <div className="section-head reveal">
+        <span className="label">
+          <span className="label-n">08</span> {tenets.label}
+        </span>
+        <h2>{tenets.heading}</h2>
+        <p className="dek">{tenets.dek}</p>
+      </div>
+
+      <div className="tenet-grid">
+        {tenets.items.map((item) => (
+          <article className="tenet reveal" key={item.key}>
+            <span className="mono tiny muted">{item.key}</span>
+            <span className="tenet-name">{item.name}</span>
+            <p className="tenet-claim">{item.claim}</p>
+            <p className="tenet-body">{item.body}</p>
+            <p className="tenet-proof">{item.proof}</p>
+            <p className="tenet-test">
+              <span className="mono">test</span>
+              {item.test}
+            </p>
+            <div className="tenet-foot">
+              <TagChip tag={item.tag} />
+              <Cite ids={item.source} />
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <p className="punch reveal">{tenets.punch}</p>
+    </section>
+  );
+}
+
 export function Numbers() {
   return (
     <section className="section" id="numbers">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">08</span> {economics.label}
+          <span className="label-n">10</span> {economics.label}
         </span>
         <h2>{economics.heading}</h2>
         <p className="dek">{economics.dek}</p>
@@ -332,7 +430,7 @@ export function Lessons() {
     <section className="section" id="lessons">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">09</span> Why this one does not die
+          <span className="label-n">11</span> Why this one does not die
         </span>
         <h2>Four things the last ten years taught.</h2>
         <p className="dek">
@@ -365,7 +463,7 @@ export function Months() {
     <section className="section" id="months">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">10</span> The gates
+          <span className="label-n">12</span> The gates
         </span>
         <h2>Four gates, written to be failed.</h2>
         <p className="dek">
@@ -398,7 +496,7 @@ export function Ask() {
     <section className="section" id="ask">
       <div className="section-head reveal">
         <span className="label">
-          <span className="label-n">11</span> {ask.label}
+          <span className="label-n">13</span> {ask.label}
         </span>
         <h2>{ask.heading}</h2>
       </div>
