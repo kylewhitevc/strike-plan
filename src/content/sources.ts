@@ -201,6 +201,18 @@ export const sources = {
     date: "2026",
     note: "Open specs; NIP-5A is how this page is published",
   },
+  eia_ohio: {
+    label: "EIA — Electric Power Monthly, table 5.6.A, Ohio",
+    url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a",
+    date: "2026-11-24",
+    note: "Ohio commercial 12.82¢/kWh, industrial 10.19¢, September 2026",
+  },
+  hashprice: {
+    label: "Hashrate Index — bitcoin hashprice",
+    url: "https://hashrateindex.com/hashprice",
+    date: "2026-12-06",
+    note: "$19.73 per PH/s per day, network 971 EH/s",
+  },
   loneliness: {
     label: "U.S. Surgeon General — Our Epidemic of Loneliness and Isolation",
     url: "https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
