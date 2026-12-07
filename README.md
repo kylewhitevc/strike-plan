@@ -35,14 +35,17 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
    people out of the house.
 8. **The three tenets** — bitcoin, open source, humanity: the mechanism, the
    proof, and the test each one has to pass in this building.
-9. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
+9. **The power** — Macy's leaves and the amps stay: a kilowatt-hour priced at
+   12.82 cents as retail load, 4.6 cents as hash and $2.86 as GPU time, and why
+   the miner is what makes the added capacity bankable.
+10. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
    78/12/10 and settled in 1.4 seconds. Synthetic, and labeled as such.
-10. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
+11. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
     gap, and the math for why the full box closes it.
-11. **The lessons** — the four ways this idea has already died elsewhere.
-12. **The gates** — four dated checkpoints, starting with the mortgage balance,
+12. **The lessons** — the four ways this idea has already died elsewhere.
+13. **The gates** — four dated checkpoints, starting with the mortgage balance,
     each written to be failed.
-13. **The ask** — twenty minutes, $150,000, first right on the box, and the
+14. **The ask** — twenty minutes, $150,000, first right on the box, and the
     building at $21.5M if the pilot holds.
 
 ## Stack
