@@ -30,14 +30,19 @@ Live: https://npub1gqk60zh2mu5d7vzzqhuspxpghp8e8m9hrkmdm6x6ldwq0ufde4ssyplzph.ns
 5. **The floor** — an SVG lease plan of eight units, a forty-seat room, an edit
    bay and the till, plus the unit list.
 6. **The shows** — four formats, each shot on the floor it is about.
-7. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
+7. **The IRL layer** — Meta's local-events app, its five surfaces, and why a
+   venue with a Tuesday schedule is the supply half of an app built to get
+   people out of the house.
+8. **The three tenets** — bitcoin, open source, humanity: the mechanism, the
+   proof, and the test each one has to pass in this building.
+9. **The till** — an interactive receipt: one $88 hoodie, 91,286 sats, split
    78/12/10 and settled in 1.4 seconds. Synthetic, and labeled as such.
-8. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
-   gap, and the math for why the full box closes it.
-9. **The lessons** — the four ways this idea has already died elsewhere.
-10. **The gates** — four dated checkpoints, starting with the mortgage balance,
+10. **The numbers** — a 3,200 sq ft pilot: $345,200 out, $246,400 in, a $98,800
+    gap, and the math for why the full box closes it.
+11. **The lessons** — the four ways this idea has already died elsewhere.
+12. **The gates** — four dated checkpoints, starting with the mortgage balance,
     each written to be failed.
-11. **The ask** — twenty minutes, $150,000, first right on the box, and the
+13. **The ask** — twenty minutes, $150,000, first right on the box, and the
     building at $21.5M if the pilot holds.
 
 ## Stack

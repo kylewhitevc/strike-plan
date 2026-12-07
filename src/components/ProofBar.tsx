@@ -1,4 +1,4 @@
-import { acquisition, economics, figures, theFile, unverified } from "../content/plan";
+import { acquisition, economics, figures, irl, tenets, theFile, unverified } from "../content/plan";
 
 /** Counted from the data, never written by hand. */
 export function ProofBar() {
@@ -9,6 +9,9 @@ export function ProofBar() {
     ...acquisition.build,
     ...economics.costs,
     ...economics.revenue,
+    ...irl.facts,
+    ...irl.surfaces,
+    ...tenets.items,
   ];
   const count = (tag: string) => tagged.filter((row) => row.tag === tag).length;
 

@@ -1,7 +1,7 @@
 import { useScrollReveal } from "./lib/useScrollReveal";
 import { ProofBar } from "./components/ProofBar";
 import { FloorSection, Idea, TheFile, TheBuy, Operators } from "./components/Sections";
-import { Shows, Numbers, Lessons, Months, Ask, Appendix, Footer } from "./components/Sections";
+import { Shows, Irl, Tenets, Numbers, Lessons, Months, Ask, Appendix, Footer } from "./components/Sections";
 import { Till } from "./components/Till";
 import { meta, till } from "./content/plan";
 
@@ -11,6 +11,8 @@ const nav = [
   ["#operators", "Operators"],
   ["#floor", "The floor"],
   ["#shows", "Shows"],
+  ["#irl", "IRL"],
+  ["#tenets", "Tenets"],
   ["#till", "Till"],
   ["#numbers", "Numbers"],
   ["#ask", "Ask"],
@@ -25,6 +27,7 @@ const ticker = [
   "14.9% YIELD ON THE BASIS",
   "OFFER $21.5M · BELOW BASIS",
   "$338,839 OWED IN TAX",
+  "BITCOIN · OPEN SOURCE · HUMANITY",
 ];
 
 export default function App() {
@@ -130,11 +133,13 @@ export default function App() {
         <Idea />
         <FloorSection />
         <Shows />
+        <Irl />
+        <Tenets />
 
         <section className="section" id="till">
           <div className="section-head reveal">
             <span className="label">
-              <span className="label-n">07</span> {till.label}
+              <span className="label-n">09</span> {till.label}
             </span>
             <h2>{till.heading}</h2>
             <p className="dek">{till.dek}</p>

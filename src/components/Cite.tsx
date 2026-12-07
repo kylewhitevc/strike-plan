@@ -27,6 +27,12 @@ const SHORT: Record<SourceId, string> = {
   cafaro_props: "cafaro",
   eastwood: "eastwood",
   tribtoday: "trib",
+  irl_app: "appstore",
+  irl_verge: "verge",
+  irl_tc: "techcrunch",
+  bolts: "bolts",
+  nips: "nips",
+  loneliness: "hhs",
 };
 
 /** A source chip. Public record, offering file, or broker listing. */
