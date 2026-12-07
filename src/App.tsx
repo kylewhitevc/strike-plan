@@ -2,6 +2,7 @@ import { useScrollReveal } from "./lib/useScrollReveal";
 import { ProofBar } from "./components/ProofBar";
 import { FloorSection, Idea, TheFile, TheBuy, Operators } from "./components/Sections";
 import { Shows, Irl, Tenets, Numbers, Lessons, Months, Ask, Appendix, Footer } from "./components/Sections";
+import { Power } from "./components/Power";
 import { Till } from "./components/Till";
 import { meta, till } from "./content/plan";
 
@@ -13,6 +14,7 @@ const nav = [
   ["#shows", "Shows"],
   ["#irl", "IRL"],
   ["#tenets", "Tenets"],
+  ["#power", "Power"],
   ["#till", "Till"],
   ["#numbers", "Numbers"],
   ["#ask", "Ask"],
@@ -135,11 +137,12 @@ export default function App() {
         <Shows />
         <Irl />
         <Tenets />
+        <Power />
 
         <section className="section" id="till">
           <div className="section-head reveal">
             <span className="label">
-              <span className="label-n">09</span> {till.label}
+              <span className="label-n">10</span> {till.label}
             </span>
             <h2>{till.heading}</h2>
             <p className="dek">{till.dek}</p>
