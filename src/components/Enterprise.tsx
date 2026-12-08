@@ -1,5 +1,6 @@
 import { Cite, TagChip } from "./Cite";
 import { enterprise, type LedgerLine } from "../content/enterprise";
+import { costSeg } from "../content/tax";
 
 function MoneyColumn({
   title,
@@ -96,6 +97,13 @@ export function Enterprise() {
           rows={enterprise.batteryEarn}
         />
       </div>
+
+      <div className="money-grid">
+        <MoneyColumn title="The building, taken apart" total={costSeg.total} rows={costSeg.rows} />
+        <MoneyColumn title="Year one, both assets" total={costSeg.shieldTotal} rows={costSeg.shield} />
+      </div>
+
+      <p className="read reveal">{costSeg.note}</p>
 
       <div className="lesson-grid">
         {enterprise.cases.map((row) => (
