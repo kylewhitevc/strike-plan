@@ -38,6 +38,7 @@ const SHORT: Record<SourceId, string> = {
   base_austin: "austin",
   megapack: "tesla",
   irc48: "irc",
+  irc168: "168",
   irs946: "irs",
   pjm: "pjm",
 };
